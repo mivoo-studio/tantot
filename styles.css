@@ -45,7 +45,7 @@ main{padding:14px 20px}
 .chips button{flex:none;padding:0 17px;border-radius:22px;background:var(--soft);font-weight:650}
 .chips [aria-pressed=true]{background:var(--c);color:var(--on)}
 nav{position:fixed;inset:auto 0 0;background:var(--bg);border-top:1px solid var(--line);padding:6px 8px calc(6px + env(safe-area-inset-bottom));z-index:5}
-nav div{display:grid;grid-template-columns:repeat(4,1fr);max-width:560px;margin:auto}
+nav div{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;max-width:560px;margin:auto}
 nav button{display:grid;justify-items:center;gap:3px;padding:7px 0;font-size:13px;font-weight:650;color:var(--sub);border-radius:16px}
 nav [aria-current=page]{color:var(--link)}
 .nota{background:var(--soft);border-radius:18px;padding:14px 16px;margin:16px 0;font-size:15px;color:var(--sub)}
@@ -96,3 +96,33 @@ main .cta{background:var(--c);color:var(--on)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
 .marca{display:flex;align-items:center;gap:10px;margin:2px 8px -14px;font-size:26px;letter-spacing:-.02em;line-height:34px}.marca img{border-radius:9px}
+
+/* aprender */
+.grupo{font-size:22px;margin:22px 0 10px}.grupo:first-child{margin-top:8px}
+.licoes{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.licao{background:var(--soft);border-radius:22px;padding:15px 16px 16px;display:flex;flex-direction:column;gap:2px;transition:transform .15s}.licao:active{transform:scale(.97)}
+.licao b{font-family:Gabarito,sans-serif;font-size:19px;line-height:1.15}.licao>i{font-style:normal;color:var(--sub);font-size:15px;flex:1}
+.barrinha{display:block;height:6px;border-radius:3px;background:var(--line);margin-top:12px;overflow:hidden}.barrinha i{display:block;height:100%;background:var(--c);border-radius:3px}
+.cola{position:sticky;top:0;z-index:4;background:var(--bg);margin:0 -20px;padding:calc(8px + env(safe-area-inset-top)) 20px 8px}
+main .seg{background:var(--soft)}main .seg [aria-pressed=true]{background:var(--c);color:var(--on)}
+.tempos{padding-bottom:4px}.tempos button{flex:1;text-align:center}
+section h2{font-size:22px;margin:20px 0 2px}.expl{color:var(--sub);font-size:15px;margin:4px 0 6px}
+.item{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line)}
+.toca{flex:1;display:flex;align-items:center;gap:14px;padding:11px 0}
+.tx{flex:1}.tx b{display:block;font-size:19px;font-weight:700;line-height:1.25}.tx i{display:block;font-style:normal;color:var(--sub);font-size:16px}.tx small{display:block;font-size:14px;line-height:1.35;color:var(--sub);margin-top:3px}
+.alto,.cor,.emo{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center}
+.alto{background:var(--soft);color:var(--link)}.alto svg{width:19px;height:19px}
+.on .alto{background:var(--c);color:var(--on)}.on .tx b{color:var(--link)}.on .cor,.on .emo{outline:3px solid var(--link);outline-offset:2px}
+.cor{box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 25%,transparent)}.emo{font-size:30px;line-height:1}
+.cor.g{width:72px;height:72px;margin-bottom:14px;box-shadow:0 0 0 3px var(--on)}.emo.g{width:auto;height:auto;font-size:76px;justify-content:start;margin-bottom:12px}
+.item .st{width:44px;height:44px;min-height:44px;border-color:transparent;color:var(--sub)}.item .st svg{width:20px;height:20px;stroke-width:2.2}
+.item .st.ok{background:none;color:var(--link)}.item .st.ok svg{stroke-width:3.4}
+@media(max-width:380px){nav button{font-size:12px}}
+
+.leve{background:color-mix(in srgb,var(--on) 14%,transparent);color:var(--on);margin-top:10px}
+.ouvir{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;text-align:center;padding:12px 0}
+.ouvir button span{width:112px;height:112px;border-radius:50%;display:grid;place-items:center;background:var(--pop);color:var(--onpop)}.ouvir svg{width:46px;height:46px}
+.ouvir p{font-size:22px;font-weight:700}.ouvir h1{font-size:clamp(26px,8vw,38px)}
+.ops{display:grid;gap:8px;margin-top:14px}.ops button{min-height:54px;padding:8px 18px;border-radius:20px;background:color-mix(in srgb,var(--on) 13%,transparent);font-weight:700;font-size:17px;display:flex;align-items:center;justify-content:space-between;gap:10px;line-height:1.25}
+.ops .certa{background:var(--on);color:var(--c)}.en .ops .certa{color:#ffe9df}.ops .errada{text-decoration:line-through}.ops .fora{opacity:.5}
+@media(max-height:700px){.ouvir button span{width:80px;height:80px}.ops button{min-height:46px}.ops{margin-top:8px;gap:6px}.treino .cta{margin-top:10px;min-height:50px}}

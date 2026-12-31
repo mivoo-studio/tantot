@@ -3,7 +3,7 @@ Endereço: https://mivoostudio.com/app/tantot/ (o worker da Central repassa; git
 
 PWA de estudo de inglês e francês. Uso pessoal. Sem dados pessoais no repositório: o progresso fica só no aparelho.
 
-A cada publicação, subir a versão em `sw.js` e `app.js`.
+A cada publicação, subir a versão em `sw.js` e `app.js`. Lições em `lic.js` (gerado); som corrigido precisa de nome novo.
 
 ## Créditos
 - Voz em inglês: Pocket TTS (Kyutai, CC BY 4.0), voz Jane, do VCTK Corpus (CC BY 4.0).
