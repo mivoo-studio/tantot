@@ -1,4 +1,4 @@
-const VERSAO='v1';
+const VERSAO='v2';
 const $=(s,e=document)=>e.querySelector(s),app=$('#app');
 const LING={fr:{n:'Français',pt:'Francês',oi:'Salut, Igor !',voz:'Voz de computador'},en:{n:'English',pt:'Inglês',oi:'Hi, Igor!',voz:'Voz de computador (Jane)'}};
 const SIT={mercado:'Mercado',comuna:'Comuna',cliente:'Cliente',medico:'Médico',rua:'Na rua',nativa:'Nativa',minhas:'Minhas'};
@@ -9,7 +9,7 @@ const vib=p=>{try{navigator.vibrate&&navigator.vibrate(p)}catch(e){}};
 const dia=(n=0)=>{const d=new Date();d.setDate(d.getDate()+n);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
 
 /* cada idioma guarda os estudos dele, separado */
-const CH=l=>'idiomas:'+l,cache={};
+const CH=l=>'tantot:'+l,cache={};
 const est=l=>{if(cache[l])return cache[l];let v={};try{v=JSON.parse(localStorage.getItem(CH(l)))||{}}catch(e){}return cache[l]={prog:{},minhas:[],hoje:null,...v}};
 const salva=l=>{try{localStorage.setItem(CH(l),JSON.stringify(cache[l]))}catch(e){avisa('Não consegui guardar neste aparelho.')}};
 const frase=(l,id)=>FRASES[l].find(f=>f.id==id);

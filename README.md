@@ -1,4 +1,6 @@
-# Idiomas
+# Tantôt
+Endereço: https://mivoostudio.com/app/tantot/ (o worker da Central repassa; github.io é só bastidor).
+
 PWA de estudo de inglês e francês. Uso pessoal. Sem dados pessoais no repositório: o progresso fica só no aparelho.
 
 A cada publicação, subir a versão em `sw.js` e `app.js`.
