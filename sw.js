@@ -1,4 +1,4 @@
-const VERSAO='v2',CACHE='tantot-'+VERSAO;
+const VERSAO='v3',CACHE='tantot-'+VERSAO;
 const BASE=['./','index.html','styles.css','data.js','app.js','manifest.webmanifest','fonts/gabarito.woff2','fonts/figtree.woff2','icons/icon-192.png','icons/icon-512.png'];
 importScripts('data.js?'+VERSAO);
 const SONS=['fr','en'].flatMap(l=>[...FRASES[l].map(f=>f.id),...CONVERSAS[l].flatMap(c=>c.l.filter(f=>f.a).map(f=>f.a))].map(i=>`audio/${l}-${i}.mp3`));

@@ -12,7 +12,7 @@ h1,h2,.big{font-family:Gabarito,Figtree,sans-serif;font-weight:800;line-height:1
 p{margin:0}svg{display:block;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 
 /* início: dois balões que conversam */
-.home{min-height:100dvh;display:grid;grid-template-rows:1fr 1fr;gap:30px;padding:calc(14px + env(safe-area-inset-top)) 14px calc(38px + env(safe-area-inset-bottom));max-width:560px;margin:auto}
+.home{min-height:100dvh;display:grid;grid-template-rows:auto 1fr 1fr;gap:30px;padding:calc(14px + env(safe-area-inset-top)) 14px calc(38px + env(safe-area-inset-bottom));max-width:560px;margin:auto}
 .lingua{position:relative;background:var(--c);color:var(--on);border-radius:38px;padding:26px 24px;display:flex;flex-direction:column;justify-content:space-between;width:100%;transition:transform .15s}
 .lingua:active{transform:scale(.985)}
 .lingua::after{content:"";position:absolute;bottom:-23px;width:44px;height:25px;background:var(--c)}
@@ -94,3 +94,5 @@ main .cta{background:var(--c);color:var(--on)}
 #nova{position:fixed;inset:calc(10px + env(safe-area-inset-top)) 12px auto;margin:auto;max-width:536px;background:var(--ink);color:var(--bg);border-radius:24px;padding:6px 8px 6px 18px;display:flex;align-items:center;justify-content:space-between;font-weight:650;z-index:30}#nova[hidden]{display:none}#nova button{background:var(--bg);color:var(--ink);border-radius:20px;padding:0 18px;font-weight:800}
 @media(max-height:700px){.lingua{padding:18px 22px}.acoes{margin:10px 0}.acoes .m span{width:72px;height:72px}.acoes span{width:52px;height:52px}.frase h1{font-size:clamp(26px,8vw,36px)}.frase .d{margin-top:10px;padding-top:10px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.marca{display:flex;align-items:center;gap:10px;margin:2px 8px -14px;font-size:26px;letter-spacing:-.02em;line-height:34px}.marca img{border-radius:9px}
